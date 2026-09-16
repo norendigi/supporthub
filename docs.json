@@ -32,8 +32,8 @@
     ]
   },
   "logo": {
-    "light": "/images/Logo_noBackground.svg",
-    "dark": "/images/Logo_noBackground.svg"
+    "light": "/images/SupportHubLogo_Dark.svg",
+    "dark": "/images/SupportHubLogo.svg"
   },
   "navbar": {
     "links": [],
@@ -87,5 +87,8 @@
     "fonts": {
       "family": "Plus Jakarta Sans"
     }
+  },
+  "appearance": {
+    "default": "dark"
   }
 }
