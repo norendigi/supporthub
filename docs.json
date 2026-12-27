@@ -10,6 +10,14 @@
   "navigation": {
     "groups": [
       {
+        "group": "Contacting Noren",
+        "pages": [
+          "contact-us",
+          "how-to-get-console-output",
+          "license-transfers"
+        ]
+      },
+      {
         "group": "Getting Started",
         "pages": [
           "welcome",
@@ -21,10 +29,31 @@
         "group": "Products",
         "pages": [
           {
-            "group": "Nametags",
+            "group": "flo Vehicle Access Control",
             "pages": [
-              "nametags/features",
-              "nametags/setup"
+              "feature-list",
+              "setup"
+            ]
+          },
+          {
+            "group": "ParkingPal",
+            "pages": [
+              "feature-list-2",
+              "setup-2"
+            ]
+          },
+          {
+            "group": "AdGlide Advertisement System",
+            "pages": [
+              "feature-list-2-2",
+              "setup-2-2"
+            ]
+          },
+          {
+            "group": "Nadium Lighting System",
+            "pages": [
+              "feature-list-2-2-2",
+              "setup-2-2-2"
             ]
           }
         ]
