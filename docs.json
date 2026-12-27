@@ -1,6 +1,6 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
+  "theme": "almond",
   "name": "Noren Support Hub",
   "colors": {
     "primary": "#0B1730",
@@ -90,5 +90,9 @@
   },
   "appearance": {
     "default": "dark"
+  },
+  "version": 1,
+  "fonts": {
+    "family": "Plus Jakarta Sans"
   }
 }
